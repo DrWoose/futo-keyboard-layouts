@@ -924,6 +924,8 @@ languages:
   zh_Hant:
     - zh_qwerty
     - zh_stroke
+    - zh_zhuyin_full
+    - zh_zhuyin_staggered
   zu:
     - qwerty
     - qwertz
